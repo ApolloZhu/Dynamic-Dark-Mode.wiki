@@ -1,6 +1,6 @@
 After searching through GitHub (and word of mouth), these are of similar functionalities around Dark Mode:
 
-- [Dynamic](https://github.com/ApolloZhu/Dynamic), which is us, update for brightness and time (scheduled and location based)
+- [Dynamic Dark Mode](https://github.com/ApolloZhu/Dynamic-Dark-Mode), which is us, update for brightness, time (scheduled and location based), shortcut keys, and touch bar button.
 - [Irvue on the Mac App Store](https://itunes.apple.com/app/id1039633667), update macOS theme with wallpaper
 - [AutinMitra/DarkM](https://github.com/AutinMitra/DarkM), update for brightness, battery, and time
 - [Panda](https://github.com/pablosproject/Panda-Mac-app), menu bar app with scheduled toggle time
