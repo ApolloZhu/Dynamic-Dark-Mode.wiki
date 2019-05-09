@@ -4,10 +4,11 @@
 
 ## Brightness
 
-/System/Library/PrivateFrameworks/CoreBrightness.framework
 /System/Library/PreferencePanes/Displays.prefPane
 
-> I regret crashing their preferences pane, which resulted in Apple writing better code and break Dynamic Dark Mode.
+> I regret crashing their preferences pane, which resulted in Apple writing better code and break Dynamic Dark Mode. So, now I have to dig into
+
+/System/Library/PrivateFrameworks/CoreBrightness.framework
 
 ## Touch Bar
 
