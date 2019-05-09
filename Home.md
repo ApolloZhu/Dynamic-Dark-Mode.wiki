@@ -1,1 +1,1 @@
-Welcome to the Dynamic wiki!
+Welcome to the Dynamic Dark Mode wiki!
