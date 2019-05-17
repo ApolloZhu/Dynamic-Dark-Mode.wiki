@@ -6,7 +6,7 @@
 
 /System/Library/PreferencePanes/Displays.prefPane
 
-> I regret crashing their preferences pane, which resulted in Apple writing better code and break Dynamic Dark Mode. So, now I have to dig into
+> I regret crashing their preferences pane, which resulted in Apple writing better code and break Dynamic Dark Mode. That means I probably should dig into this thing as well:
 
 /System/Library/PrivateFrameworks/CoreBrightness.framework
 
